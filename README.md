@@ -19,5 +19,5 @@ Then open <http://localhost:8000>.
 
 ## Deploy
 
-Push to `main` on the repository `USERNAME.github.io`; GitHub Pages serves it at
-<https://USERNAME.github.io>.
+Push to `main` on the repository `MC661647.github.io`; GitHub Pages serves it at
+<https://MC661647.github.io>.
