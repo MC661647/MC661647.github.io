@@ -109,8 +109,14 @@ figcaption{font-size:12.8px;color:var(--muted);margin-top:10px;line-height:1.5}
 .foot p{margin:0 0 4px}
 .muted{color:var(--muted)}
 
+.duo{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin:38px 0}
+.duo figure{margin:0;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.duo img{width:100%;aspect-ratio:16/10;object-fit:contain;background:#fff;padding:10px}
+.duo figcaption{padding:0 14px 14px;margin-top:0}
+
 @media (max-width:900px){
   .split{grid-template-columns:1fr;gap:30px}
+  .duo{grid-template-columns:1fr}
   .grid{grid-template-columns:repeat(2,1fr)}
   .cards{grid-template-columns:1fr}
   .cols{grid-template-columns:1fr;gap:24px}

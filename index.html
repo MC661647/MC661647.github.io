@@ -18,7 +18,7 @@
       <a href="#project">Project</a>
       <a href="#evidence">Evidence</a>
       <a href="#deliverables">Deliverables</a>
-      <a href="#coursework">Coursework</a>
+      <a href="#assignment">Assignment 02</a>
     </nav>
   </div>
 </header>
@@ -148,20 +148,62 @@
     </div>
   </section>
 
-  <section class="block alt" id="coursework">
+  <section class="block alt" id="assignment">
     <div class="wrap">
-      <h2>Coursework repositories</h2>
-      <p class="sub">Assignment artefacts, kept separate from the project product.</p>
+      <h2>Assignment 02 &mdash; Air quality and respiratory health in Greater London</h2>
+      <p class="sub">CISC7204 &middot; Pair 14 &middot; 2013&ndash;2024 panel &middot; 33 authorities &middot; 12 publication figures</p>
+
+      <div class="split">
+        <div>
+          <p>
+            A twelve-year panel linking PM2.5, NO2 and PM10 to respiratory hospital
+            admissions across Greater London, with borough fixed effects, a COVID
+            structural break, and a reproducible Dash explorer. Six executed
+            notebooks, a hash-pinned test suite and one figure per claim.
+          </p>
+          <ul class="ticks">
+            <li><strong>Pollution fell, the WHO gap did not.</strong> Population-weighted PM2.5 dropped 36.9% (14.11 to 8.91 &micro;g/m&sup3;); every borough met the 10 &micro;g/m&sup3; UK target, none met the 5.0 &micro;g/m&sup3; WHO guideline.</li>
+            <li><strong>What survives fixed effects.</strong> Regional PM2.5 is absorbed by borough effects; local traffic NO2 is not (+8.97 COPD admissions per 100,000 per +1 &micro;g/m&sup3;, p = 0.001).</li>
+            <li><strong>2020 is a break, not a trend.</strong> Admissions fell three to four times faster than pollution, which inflates naive correlations.</li>
+            <li><strong>Every number is pinned.</strong> Headline figures are read from JSON and CSV outputs and asserted by the test suite.</li>
+          </ul>
+          <p class="note">
+            Reproduce with <code>python run_all.py --stage pipeline</code>; the
+            cleaned tables ship with the code, so no download is needed.
+          </p>
+        </div>
+        <figure class="shot">
+          <img src="assets/figures/a2_trajectories.png" alt="Annual pollution trajectories for London boroughs against the WHO guideline" loading="lazy">
+          <figcaption>Borough-level PM2.5 and NO2 trajectories against the WHO 2021 guideline.</figcaption>
+        </figure>
+      </div>
+
+      <div class="duo">
+        <figure>
+          <img src="assets/figures/a2_choropleth.png" alt="Dual choropleth of pollution and respiratory admissions over time" loading="lazy">
+          <figcaption>Coordinated spatial and temporal view, with a provenance sidecar per figure.</figcaption>
+        </figure>
+        <figure>
+          <img src="assets/figures/a2_dashboard.png" alt="Dash explorer for the London air quality panel" loading="lazy">
+          <figcaption>The interactive explorer: borough, year and pollutant selection.</figcaption>
+        </figure>
+      </div>
+
       <div class="cards">
-        <a class="card" href="https://github.com/MC661647/CISC7204-MC661647-2026GitHub">
-          <span class="tag">Repository</span>
-          <h3>Assignment 01</h3>
-          <p>Notebook tasks, visualisation exercises and written discussion.</p>
+        <a class="card" href="https://github.com/MC661647/CISC7204-MC661647-2026GitHub/tree/main/cisc7204-Assgn02-2026-MC661647/deliverables">
+          <span class="tag">Report</span>
+          <h3>Final report</h3>
+          <p>Ten-section write-up, PDF and DOCX, plus the slide deck and demo script.</p>
+        </a>
+        <a class="card" href="https://github.com/MC661647/CISC7204-MC661647-2026GitHub/tree/main/cisc7204-Assgn02-2026-MC661647/code">
+          <span class="tag">Code</span>
+          <h3>Reproducible archive</h3>
+          <p>Pipeline, six notebooks, Dash app, twelve figures and the test suite.</p>
         </a>
         <a class="card" href="https://github.com/MC661647/CISC7204-MC661647-2026GitHub">
           <span class="tag">Repository</span>
-          <h3>Assignment 02</h3>
-          <p>Dash application, label design and notebook task summary.</p>
+          <h3>Assignment repository</h3>
+          <p>Everything for Assignment 02, kept apart from the semester project.</p>
         </a>
       </div>
     </div>
