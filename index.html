@@ -4,21 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HO MAN HOU &mdash; Data Science Portfolio</title>
-<meta name="description" content="Data science portfolio of HO MAN HOU (MC661647), CISC7204, University of Macau. Flight-delay analytics, reproducibility and honest reporting.">
+<meta name="description" content="Data science portfolio of HO MAN HOU (MC661647), University of Macau: reproducible pipelines, panel analysis, and figures that survive an audit.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
-<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%231b48c4'/><rect x='24' y='54' width='12' height='24' fill='%23fff'/><rect x='44' y='38' width='12' height='40' fill='%23fff'/><rect x='64' y='24' width='12' height='54' fill='%23fff'/></svg>">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230b0d0c'/><rect x='22' y='54' width='11' height='24' fill='%238ed6bd'/><rect x='44' y='36' width='11' height='42' fill='%238ed6bd'/><rect x='66' y='22' width='11' height='56' fill='%238ed6bd'/></svg>">
 </head>
 <body>
-<a class="skip" href="#main">Skip to content</a>
+<a class="skip" href="#work">Skip to work</a>
 
 <header class="nav">
   <div class="wrap nav-inner">
-    <a class="brand" href="#top">HO MAN HOU</a>
+    <a class="brand" href="#top">
+      <span class="mark" aria-hidden="true"><svg viewBox="0 0 32 32" width="22" height="22"><path d="M3 26 L11 6 L16 18 L21 10 L29 26" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      <span class="brand-text">HO MAN HOU<span class="sep">/</span>Data Scientist</span>
+    </a>
     <nav aria-label="Sections">
-      <a href="#project">Project</a>
-      <a href="#evidence">Evidence</a>
-      <a href="#deliverables">Deliverables</a>
-      <a href="#assignment">Assignment 02</a>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
     </nav>
   </div>
 </header>
@@ -26,236 +31,183 @@
 <main id="main">
 
   <section class="hero" id="top">
-    <div class="wrap">
-      <p class="eyebrow">Data Science Portfolio &middot; CISC7204 &middot; University of Macau</p>
-      <h1>HO&nbsp;MAN&nbsp;HOU <span class="sid">MC661647</span></h1>
-      <p class="lede">
-        I build analysis that a reader can check. My work pairs a reproducible
-        pipeline with an explicit statement of what the evidence does
-        <em>not</em> support &mdash; because a number without its limits is not a finding.
-      </p>
-      <div class="cta">
-        <a class="btn primary" href="https://github.com/MC661647/cisc7204-Class_K-Team_01-FinalProject">View the project repository</a>
-        <a class="btn ghost" href="assets/deliverables/CISC7204-Team01-FinalReport.pdf">Read the report (PDF)</a>
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow">Data Science &middot; Visualisation &middot; Reproducibility</p>
+        <h1>I turn messy records into claims you can <em>check</em>.</h1>
+        <p class="lede">
+          I am Tom, a data science student at the University of Macau. I build
+          reproducible pipelines, models that state their own limits, and figures
+          that survive someone auditing them.
+        </p>
+        <p class="status"><span class="dot" aria-hidden="true"></span>Open to data science roles</p>
+        <div class="cta">
+          <a class="btn solid" href="#work">View selected work</a>
+          <a class="btn ghost" href="https://github.com/MC661647">GitHub</a>
+        </div>
       </div>
-      <dl class="stats">
-        <div><dt>61.7M</dt><dd>completed flights analysed<br><span>2015&ndash;2024 panel</span></dd></div>
-        <div><dt>7</dt><dd>executable notebooks<br><span>each rebuilds its figures</span></dd></div>
-        <div><dt>195</dt><dd>airports with matched<br><span>coordinates and metadata</span></dd></div>
-        <div><dt>0.69</dt><dd>holdout ROC AUC, gradient<br><span>boosting vs 0.50 baseline</span></dd></div>
+      <figure class="hero-figure">
+        <div class="plate">
+          <img src="assets/figures/13_dashboard.png" alt="Overview of the flight-delay dashboard: filters, delay distribution and cause composition" loading="eager">
+        </div>
+        <figcaption><span class="chip">Evidence &rarr; model &rarr; decision</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="block" id="work">
+    <div class="wrap">
+      <p class="label">Selected case studies</p>
+      <div class="block-head">
+        <h2>Work measured by what a reader can verify, not by notebook count.</h2>
+        <p class="side">
+          Each project starts with a question and ends with a reproducible
+          artefact: a pipeline, a dashboard, a report. Every headline number is
+          read from a stored output rather than retyped.
+        </p>
+      </div>
+
+      <article class="case wide">
+        <div class="case-figure">
+          <div class="plate"><img src="assets/figures/01_cause_waffle.png" alt="Reported cause minutes for US domestic flights" loading="lazy"></div>
+        </div>
+        <div class="case-body">
+          <p class="case-index">01 / Panel analysis</p>
+          <h3>US Domestic Flight Delay Drivers</h3>
+          <p class="case-text">
+            A ten-year panel of 61.7 million completed flights: the reported cause
+            mix, the long tail of arrival delay, exploratory airport groups, and an
+            honest account of why severe-delay ranking is not a probability.
+          </p>
+          <dl class="metrics">
+            <div><dt>61.7M</dt><dd>completed flights,<br>2015&ndash;2024</dd></div>
+            <div><dt>0.69</dt><dd>holdout ROC AUC,<br>vs 0.50 baseline</dd></div>
+          </dl>
+          <ul class="tags"><li>Python</li><li>pandas</li><li>scikit-learn</li><li>Dash</li></ul>
+          <a class="repo-link" href="https://github.com/MC661647/cisc7204-Class_K-Team_01-FinalProject">View repository <span aria-hidden="true">&nearr;</span></a>
+        </div>
+      </article>
+
+      <div class="case-row">
+        <article class="case">
+          <div class="case-figure">
+            <div class="plate"><img src="assets/figures/a2_trajectories.png" alt="Pollution trajectories for London boroughs against the WHO guideline" loading="lazy"></div>
+          </div>
+          <div class="case-body">
+            <p class="case-index">02 / Environmental epidemiology</p>
+            <h3>Air Quality and Respiratory Admissions in London</h3>
+            <p class="case-text">
+              Twelve years, 33 authorities, borough fixed effects. Regional PM2.5 is
+              absorbed by London-wide year effects; locally emitted traffic NO2 survives.
+            </p>
+            <dl class="metrics">
+              <div><dt>36.9%</dt><dd>fall in population-weighted<br>PM2.5, 2013&ndash;2024</dd></div>
+            </dl>
+            <ul class="tags"><li>statsmodels</li><li>Fixed effects</li><li>Plotly</li></ul>
+            <a class="repo-link" href="https://github.com/MC661647/CISC7204-MC661647-2026GitHub/tree/main/cisc7204-Assgn02-2026-MC661647/deliverables">View deliverables <span aria-hidden="true">&nearr;</span></a>
+          </div>
+        </article>
+
+        <article class="case">
+          <div class="case-figure">
+            <div class="plate"><img src="assets/figures/a2_dashboard.png" alt="Interactive Dash explorer for the London air quality panel" loading="lazy"></div>
+          </div>
+          <div class="case-body">
+            <p class="case-index">03 / Interface</p>
+            <h3>Two Reproducible Dash Explorers</h3>
+            <p class="case-text">
+              Linked filters, keyboard-accessible selection and captions written for
+              non-specialists, each sitting on top of a pipeline that regenerates the
+              figures it displays.
+            </p>
+            <dl class="metrics">
+              <div><dt>2</dt><dd>applications, both<br>rebuilt from source</dd></div>
+            </dl>
+            <ul class="tags"><li>Dash</li><li>Plotly</li><li>Callbacks</li></ul>
+            <a class="repo-link" href="https://github.com/MC661647/cisc7204-Class_K-Team_01-FinalProject/tree/main/dashboard">View the app <span aria-hidden="true">&nearr;</span></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="block alt" id="about">
+    <div class="wrap about-grid">
+      <div>
+        <p class="label">About</p>
+        <h2>Technical depth, reader clarity.</h2>
+        <p>
+          I work across the full cycle: framing the question, auditing the data,
+          fitting models whose assumptions I can defend, and writing the result so
+          that a non-specialist can follow it and a specialist can reproduce it.
+        </p>
+        <p>
+          My strongest interest sits where panel data, spatial comparison and
+          public-interest questions meet. I care about reproducibility and
+          explainability, and about whether the final number changes a decision.
+        </p>
+      </div>
+      <dl class="skills">
+        <div><dt>Modelling</dt><dd>Panel and fixed-effects regression, OLS and quantile models with clustered errors, gradient boosting, permutation importance</dd></div>
+        <div><dt>Engineering</dt><dd>Reproducible pipelines, content-hash provenance, pytest contracts, Git, stage-based entry points</dd></div>
+        <div><dt>Visualisation</dt><dd>Dash and Plotly, static figure systems, provenance sidecars, captions graded for different readers</dd></div>
+        <div><dt>Practice</dt><dd>Data audit and exclusion rules, sensitivity checks, temporal holdouts, explicit statements of what a model cannot support</dd></div>
       </dl>
     </div>
   </section>
 
-  <section class="block" id="project">
-    <div class="wrap">
-      <h2>Featured project &mdash; US domestic flight delay drivers</h2>
-      <p class="sub">CISC7204 Semester Project &middot; Class K &middot; Team 01 &middot; v0.5.0</p>
-
-      <div class="split">
-        <div>
-          <p>
-            A ten-year analysis of reported delay causes, the long tail of arrival
-            delays, exploratory airport groups and the limits of severe-delay risk
-            ranking. Four research questions, each answered with a stated
-            population, an exclusion rule and a validation split.
-          </p>
-          <ul class="ticks">
-            <li><strong>Cause attribution.</strong> Carrier plus late-aircraft is a descriptive grouping &mdash; not airline control.</li>
-            <li><strong>Temporal validation.</strong> A 2024-07-01 holdout (n = 22,998) separates ranking ability from probability accuracy.</li>
-            <li><strong>Airport groups.</strong> k = 4, subsample ARI = 0.756; labels describe feature space, not causal types.</li>
-            <li><strong>Reproducibility.</strong> JSON results bind source, config and reference hashes; stale results are rejected.</li>
-          </ul>
-          <p class="note">
-            Raw data is excluded from Git by design. Rebuild with
-            <code>python run_all.py --stage data</code>, or run the synthetic
-            fixture with <code>--stage smoke</code> in about three minutes.
-          </p>
-        </div>
-        <figure class="shot">
-          <img src="assets/figures/13_dashboard.png" alt="Dash dashboard overview showing delay distribution, cause composition and filters" loading="lazy">
-          <figcaption>The linked Dash application: year, carrier, month and airport filters over a reproducible 400,000-flight sample.</figcaption>
-        </figure>
+  <section class="how">
+    <div class="wrap how-grid">
+      <div>
+        <p class="label">How I work</p>
+        <h2>A verifiable practice.</h2>
       </div>
+      <ol class="steps">
+        <li>
+          <p class="case-index">01</p>
+          <h4>Frame</h4>
+          <p>Turn the question into something measurable: define the population, the exclusion rule and the comparison that would count as evidence.</p>
+        </li>
+        <li>
+          <p class="case-index">02</p>
+          <h4>Test</h4>
+          <p>Build the simplest credible analysis, then try to break it: leakage, rank deficiency, stale references, a holdout that only sees the future.</p>
+        </li>
+        <li>
+          <p class="case-index">03</p>
+          <h4>Deliver</h4>
+          <p>Package the result so it can be checked: reproducible code, stored outputs, a report, and a clear statement of the residual uncertainty.</p>
+        </li>
+      </ol>
     </div>
   </section>
 
-  <section class="block alt" id="evidence">
-    <div class="wrap">
-      <h2>What the evidence shows</h2>
-      <p class="sub">Every chart below is generated by the pipeline, not hand-assembled.</p>
-
-      <div class="grid">
-        <figure>
-          <img src="assets/figures/01_cause_waffle.png" alt="Waffle chart of reported delay cause minutes" loading="lazy">
-          <figcaption>Reported cause minutes &mdash; complete and reconciled records only.</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/figures/05_lorenz.png" alt="Lorenz curve of delay concentration" loading="lazy">
-          <figcaption>Delay concentration: a small share of flights carries most of the tail.</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/figures/10_cluster_scatter.png" alt="Cluster scatter plot of airport groups" loading="lazy">
-          <figcaption>Exploratory airport groups in feature space (k = 4).</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/figures/15_temporal_validation.png" alt="Temporal validation chart comparing model calibration" loading="lazy">
-          <figcaption>Expanding-window validation with baseline-relative Brier intervals.</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/figures/02_monthly_composition.png" alt="Monthly composition of delay causes" loading="lazy">
-          <figcaption>Monthly cause composition alongside observed severe-delay risk.</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/figures/11_importance.png" alt="Permutation importance bar chart" loading="lazy">
-          <figcaption>Permutation importance &mdash; an association, not a causal contribution.</figcaption>
-        </figure>
-      </div>
-
-      <table class="scores">
-        <caption>Severe-delay ranking, temporal holdout (2024-07-01 onward)</caption>
-        <thead><tr><th scope="col">Model</th><th scope="col">ROC AUC</th><th scope="col">Avg. precision</th><th scope="col">Brier (lower is better)</th></tr></thead>
-        <tbody>
-          <tr><td>Constant training rate</td><td>0.5000</td><td>0.0677</td><td>0.06313</td></tr>
-          <tr><td>Logistic</td><td>0.6856</td><td>0.1452</td><td>0.06104</td></tr>
-          <tr><td>Gradient boosting</td><td><strong>0.6901</strong></td><td><strong>0.1487</strong></td><td><strong>0.06095</strong></td></tr>
-        </tbody>
-      </table>
-    </div>
-  </section>
-
-  <section class="block" id="deliverables">
-    <div class="wrap">
-      <h2>Deliverables</h2>
-      <p class="sub">Open access, no login required.</p>
-      <div class="cards">
-        <a class="card" href="assets/deliverables/CISC7204-Team01-FinalReport.pdf">
-          <span class="tag">PDF</span>
-          <h3>Final report</h3>
-          <p>Full write-up: research questions, methods, validation and stated limits.</p>
-        </a>
-        <a class="card" href="assets/deliverables/CISC7204-Team01-FinalSlides.pptx">
-          <span class="tag">PPTX</span>
-          <h3>Final slides</h3>
-          <p>Project walkthrough for the class presentation.</p>
-        </a>
-        <a class="card" href="assets/deliverables/CISC7204-Team01-Demo.mp4">
-          <span class="tag">MP4</span>
-          <h3>Dashboard demo</h3>
-          <p>Short screen recording of the interactive application in use.</p>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <section class="block alt" id="assignment">
-    <div class="wrap">
-      <h2>Assignment 02 &mdash; Air quality and respiratory health in Greater London</h2>
-      <p class="sub">CISC7204 &middot; Pair 14 &middot; 2013&ndash;2024 panel &middot; 33 authorities &middot; 12 publication figures</p>
-
-      <div class="split">
-        <div>
-          <p>
-            A twelve-year panel linking PM2.5, NO2 and PM10 to respiratory hospital
-            admissions across Greater London, with borough fixed effects, a COVID
-            structural break, and a reproducible Dash explorer. Six executed
-            notebooks, a hash-pinned test suite and one figure per claim.
-          </p>
-          <ul class="ticks">
-            <li><strong>Pollution fell, the WHO gap did not.</strong> Population-weighted PM2.5 dropped 36.9% (14.11 to 8.91 &micro;g/m&sup3;); every borough met the 10 &micro;g/m&sup3; UK target, none met the 5.0 &micro;g/m&sup3; WHO guideline.</li>
-            <li><strong>What survives fixed effects.</strong> Regional PM2.5 is absorbed by borough effects; local traffic NO2 is not (+8.97 COPD admissions per 100,000 per +1 &micro;g/m&sup3;, p = 0.001).</li>
-            <li><strong>2020 is a break, not a trend.</strong> Admissions fell three to four times faster than pollution, which inflates naive correlations.</li>
-            <li><strong>Every number is pinned.</strong> Headline figures are read from JSON and CSV outputs and asserted by the test suite.</li>
-          </ul>
-          <p class="note">
-            Reproduce with <code>python run_all.py --stage pipeline</code>; the
-            cleaned tables ship with the code, so no download is needed.
-          </p>
-        </div>
-        <figure class="shot">
-          <img src="assets/figures/a2_trajectories.png" alt="Annual pollution trajectories for London boroughs against the WHO guideline" loading="lazy">
-          <figcaption>Borough-level PM2.5 and NO2 trajectories against the WHO 2021 guideline.</figcaption>
-        </figure>
-      </div>
-
-      <div class="duo">
-        <figure>
-          <img src="assets/figures/a2_choropleth.png" alt="Dual choropleth of pollution and respiratory admissions over time" loading="lazy">
-          <figcaption>Coordinated spatial and temporal view, with a provenance sidecar per figure.</figcaption>
-        </figure>
-        <figure>
-          <img src="assets/figures/a2_dashboard.png" alt="Dash explorer for the London air quality panel" loading="lazy">
-          <figcaption>The interactive explorer: borough, year and pollutant selection.</figcaption>
-        </figure>
-      </div>
-
-      <div class="cards">
-        <a class="card" href="https://github.com/MC661647/CISC7204-MC661647-2026GitHub/tree/main/cisc7204-Assgn02-2026-MC661647/deliverables">
-          <span class="tag">Report</span>
-          <h3>Final report</h3>
-          <p>Ten-section write-up, PDF and DOCX, plus the slide deck and demo script.</p>
-        </a>
-        <a class="card" href="https://github.com/MC661647/CISC7204-MC661647-2026GitHub/tree/main/cisc7204-Assgn02-2026-MC661647/code">
-          <span class="tag">Code</span>
-          <h3>Reproducible archive</h3>
-          <p>Pipeline, six notebooks, Dash app, twelve figures and the test suite.</p>
-        </a>
-        <a class="card" href="https://github.com/MC661647/CISC7204-MC661647-2026GitHub">
-          <span class="tag">Repository</span>
-          <h3>Assignment repository</h3>
-          <p>Everything for Assignment 02, kept apart from the semester project.</p>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <section class="block" id="skills">
-    <div class="wrap">
-      <h2>Toolkit and practice</h2>
-      <div class="cols">
-        <div>
-          <h3>Analysis</h3>
-          <p>Python, pandas, NumPy, statsmodels, scikit-learn, quantile and OLS with clustered errors, clustering with stability checks.</p>
-        </div>
-        <div>
-          <h3>Communication</h3>
-          <p>Dash and Plotly, static figure systems, notebook narratives, plain-language captions for non-specialist readers.</p>
-        </div>
-        <div>
-          <h3>Engineering</h3>
-          <p>Reproducible pipelines, content-hash provenance, pytest regression suites, Git, Makefile entry points.</p>
+  <section class="contact" id="contact">
+    <div class="wrap contact-grid">
+      <div>
+        <p class="label">Start a conversation</p>
+        <h2>Have a claim worth checking?</h2>
+        <p class="lede small">I am interested in data work where the evidence has to hold up: applied analysis, reproducible tooling and public-interest data.</p>
+        <div class="cta">
+          <a class="btn solid" href="https://github.com/MC661647">GitHub <span aria-hidden="true">&nearr;</span></a>
+          <a class="btn ghost" href="assets/deliverables/CISC7204-Team01-FinalReport.pdf">Read the report</a>
         </div>
       </div>
-    </div>
-  </section>
-
-  <section class="block alt" id="next">
-    <div class="wrap narrow">
-      <h2>What I will improve next</h2>
-      <p>
-        Three things are still weak. First, the dashboard has not been tested
-        with real users &mdash; the browser checks were simulated viewports, not a
-        usability session. Second, weather data is documented as a planned
-        extension but never enters the models, so &ldquo;cause&rdquo; remains what carriers
-        report rather than what happened. Third, the 2020 fold shows probability
-        error worse than the constant-rate baseline despite AUC above 0.5; I
-        want to understand that failure rather than report around it.
-      </p>
-      <p>
-        Next I plan to run a short task-based usability test, add a calibrated
-        probability layer with explicit abstention when support is thin, and
-        extend the panel with NOAA observations to test whether the reported
-        cause mix survives contact with measured conditions.
-      </p>
+      <ul class="contact-list">
+        <li><span>Portfolio</span><a href="https://mc661647.github.io">mc661647.github.io</a></li>
+        <li><span>Semester project</span><a href="https://github.com/MC661647/cisc7204-Class_K-Team_01-FinalProject">cisc7204-Class_K-Team_01-FinalProject</a></li>
+        <li><span>Assignment 02</span><a href="https://github.com/MC661647/CISC7204-MC661647-2026GitHub">CISC7204-MC661647-2026GitHub</a></li>
+        <li><span>Programme</span><span>CISC7204 Data Science, University of Macau</span></li>
+      </ul>
     </div>
   </section>
 
 </main>
 
 <footer class="foot">
-  <div class="wrap">
-    <p><strong>HO MAN HOU</strong> &middot; MC661647 &middot; CISC7204 Data Science, University of Macau</p>
-    <p class="muted">Built as a static GitHub Pages site. All figures generated by the project pipeline.</p>
+  <div class="wrap foot-inner">
+    <p>&copy; 2026 HO MAN HOU &middot; MC661647</p>
+    <p class="muted">Built with semantic HTML and CSS. Figures generated by the project pipelines.</p>
   </div>
 </footer>
 
